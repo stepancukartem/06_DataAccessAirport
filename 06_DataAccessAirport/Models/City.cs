@@ -1,0 +1,19 @@
+﻿using System.Collections.Generic;
+
+namespace DataAccessAirport.Models
+{
+    public class City
+    {
+        public int Id { get; set; }
+
+        public string Name { get; set; }
+
+        public int CountryId { get; set; }
+
+        public Country Country { get; set; }
+
+        public ICollection<Flight> FlightsFrom { get; set; }
+
+        public ICollection<Flight> FlightsTo { get; set; }
+    }
+}
